@@ -1,0 +1,6 @@
+{
+  "name": "Backrooms: Strategic Survival",
+  "description": "An immersive analog-horror tactical survival game featuring procedurally generated floors, dynamic lighting, 10 unique weapons, and a voice-proximity squad radio powered by server-side Gemini AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
